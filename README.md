@@ -71,3 +71,6 @@
 
 * **衍生**：归因谬误清单（「曾经以为对、后来被推翻」的一类）在 [`retcon-denial\反\归因谬误.md`](https://github.com/QiDouZu/retcon-denial/blob/main/%E5%8F%8D/%E5%BD%92%E5%9B%A0%E8%B0%AC%E8%AF%AF.md)。
 
+## 口径说明（2026-12-18）
+
+**独立主题，与元语（yuan-yu）无关**：本仓库是「匮乏是理解的角度」匿名案例/学习库，属回溯性重构（retcon）框架的配套数据，不涉及元语的切/三侧面/参考系口径。按 2026-12-18 废弃清单扫描本仓库全部 Markdown：**未命中，无需标 deprecated 的旧猜想**。元语当前口径见 https://github.com/QiDouZu/yuan-yu（`frozen/` + `lean_audit/`）。
